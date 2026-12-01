@@ -72,10 +72,10 @@ This capability statement describes the requirements for systems that make CIED 
 // Observation
 * insert SupportResource(Observation, #SHALL)
 * insert SupportProfile(http://hl7.org/fhir/uv/cardx-cied/StructureDefinition/cied-connectivity-status, #SHALL)
-* insert SupportInteraction(#read, #SHALL)
+// * insert SupportInteraction(#read, #SHALL)
+// 01/Dec/2026 - removed #read interaction for Observation
 * insert SupportInteraction(#search-type, #SHALL)
 * insert SupportSearchParam(subject, http://hl7.org/fhir/SearchParameter/Observation-subject, #reference, #SHOULD)
 * insert SupportSearchParam(code, http://hl7.org/fhir/SearchParameter/clinical-code, #token, #SHALL)
 * insert SupportSearchParam(component-value-concept, http://hl7.org/fhir/SearchParameter/Observation-component-value-concept, #token, #SHOULD)
 
-// TO DO - go through and review token vs codeable concept etc.
